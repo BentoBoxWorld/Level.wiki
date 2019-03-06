@@ -25,6 +25,6 @@ Getting Top 10 players in BSkyBlock:
 7. %Level_bskyblock-island-level-top-name-4% with island level: %Level_[gamemode]-island-level-top-value-4% 
 8. %Level_bskyblock-island-level-top-name-3% with island level: %Level_[gamemode]-island-level-top-value-3% 
 9. %Level_bskyblock-island-level-top-name-2% with island level: %Level_[gamemode]-island-level-top-value-2% 
-10. %Level_bskyblock-island-level-top-name-1% with island level: %Level_[gamemode]-island-level-top-value-1% 
+10. `%Level_bskyblock-island-level-top-name-1% with island level: %Level_[gamemode]-island-level-top-value-1%` 
 
 
