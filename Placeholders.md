@@ -27,4 +27,4 @@ Getting Top 10 players in BSkyBlock:
 9. %Level_bskyblock-island-level-top-name-2% with island level: %Level_[gamemode]-island-level-top-value-2% 
 10. `%Level_bskyblock-island-level-top-name-1% with island level: %Level_[gamemode]-island-level-top-value-1%` 
 
-
+Source: https://github.com/BentoBoxWorld/BentoBox/issues/322#issuecomment-460144445
