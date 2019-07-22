@@ -8,6 +8,9 @@
 
 If the top ten is less than 10 players then the placeholder will return an empty string.
 
+Notice: if using EssentialsChat replace % with {}
+Example: {Level_[gamemode]-island-level}
+
 #### Currently there are 3 GameModes:
 - bskyblock
 - acidisland
