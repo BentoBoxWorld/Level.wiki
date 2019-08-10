@@ -1,12 +1,7 @@
 # Level Add-on Request Handlers
 
-BentoBox request handlers are a nice feature that allows getting access to internal add-on data without necessary inject and overwrite add-on.
-The Level add-on has got 2 useful request handlers that provide information about player level and top 10 players.
-
-### Usage
-
-The Level addon Request Handler works the same as all BentoBox Request Handlers. 
-You can see it in this PullRequest: https://github.com/BentoBoxWorld/BentoBox/pull/400
+Request handlers are a feature that allows getting access to internal add-on data without necessary inject and overwrite add-on.
+The Level add-on provides 2 useful request handlers that provide information about player level and top 10 players.
 
 ### Player island level request handler
 
