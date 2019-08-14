@@ -33,7 +33,7 @@ Possible values returned:
 ### Get the Top 10: `top-ten-level`
 
 ```java
-/*
+/**
  * Returns the players whose island they own is in the Top 10 mapped to the level of their island.
  * @param worldName Name of the world (Overworld) the island is in, not null.
  * @return a Map containing the UUIDs of the island owners whose island is in the Top 10, mapped to the level of their island,
