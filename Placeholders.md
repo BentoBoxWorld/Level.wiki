@@ -21,13 +21,13 @@ These placeholders are available in all currently available gamemodes ([BSkyBloc
 
 ## Usage examples
 ### Displaying Top 10 in BSkyBlock
-1. `%Level_bskyblock_top_name_10% with island level: %Level_bskyblock_top_value_10%`
-2. `%Level_bskyblock_top_name_9% with island level: %Level_bskyblock_top_value_9%`
-3. `%Level_bskyblock_top_name_8% with island level: %Level_bskyblock_top_value_8%`
-4. `%Level_bskyblock_top_name_7% with island level: %Level_bskyblock_top_value_7%`
-5. `%Level_bskyblock_top_name_6% with island level: %Level_bskyblock_top_value_6%`
-6. `%Level_bskyblock_top_name_5% with island level: %Level_bskyblock_top_value_5%`
-7. `%Level_bskyblock_top_name_4% with island level: %Level_bskyblock_top_value_4%`
-8. `%Level_bskyblock_top_name_3% with island level: %Level_bskyblock_top_value_3%`
-9. `%Level_bskyblock_top_name_2% with island level: %Level_bskyblock_top_value_2%`
-10. `%Level_bskyblock_top_name_1% with island level: %Level_bskyblock_top_value_1%`
+1. `%Level_bskyblock_top_name_1% with island level: %Level_bskyblock_top_value_1%`
+2. `%Level_bskyblock_top_name_2% with island level: %Level_bskyblock_top_value_2%`
+3. `%Level_bskyblock_top_name_3% with island level: %Level_bskyblock_top_value_3%`
+4. `%Level_bskyblock_top_name_4% with island level: %Level_bskyblock_top_value_4%`
+5. `%Level_bskyblock_top_name_5% with island level: %Level_bskyblock_top_value_5%`
+6. `%Level_bskyblock_top_name_6% with island level: %Level_bskyblock_top_value_6%`
+7. `%Level_bskyblock_top_name_7% with island level: %Level_bskyblock_top_value_7%`
+8. `%Level_bskyblock_top_name_8% with island level: %Level_bskyblock_top_value_8%`
+9. `%Level_bskyblock_top_name_9% with island level: %Level_bskyblock_top_value_9%`
+10. `%Level_bskyblock_top_name_10% with island level: %Level_bskyblock_top_value_10%`
